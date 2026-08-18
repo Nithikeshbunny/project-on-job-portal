@@ -1,0 +1,11 @@
+"use strict"
+console.log(documents);
+
+function hidebuttons(classname) {
+    document.querySelectorAll(classname).forEach(function (element) {
+        element.style.display = "none";
+    });
+}
+ hidebuttons(".jobsekker-only");
+ hidebuttons(".admin-only");
+ hidebuttons(".recruiter-only");
