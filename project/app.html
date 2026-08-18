@@ -1,0 +1,33 @@
+"use strict";
+
+// UI  Manipulations
+function get(id) {
+  return document.getElementById(id);
+}
+
+function getall(className) {
+  return document.getElementsByClassName(className);
+}
+
+function setText(element, value) {
+    if (!element) return;
+
+    element.textContent =
+    value === undefined || value === null ? "" : String(value);
+
+
+
+    function hide(element, visible = true) {
+        if (!element) return;
+        element.classList.toggle("hidden", !visible);
+    }
+
+    function addClass(element, className) {
+        if (!element) return;
+        element.classList.add(className);
+    }
+
+    function removeClass(element, className) {
+        if (!element) return;
+        element.classList.remove(className);
+    }
